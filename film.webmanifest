@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "胶片散步 · 从中环到西环泳棚",
+  "short_name": "胶片散步",
+  "lang": "zh-CN",
+  "display": "standalone",
+  "background_color": "#f6f4eb",
+  "theme_color": "#f6f4eb",
+  "icons": [
+    {
+      "src": "film-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "film-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

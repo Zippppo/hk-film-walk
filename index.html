@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f5eb">
+<title>一路向西 · 中环到西环泳棚 | 12.14 胶片散步</title>
+<meta name="description" content="中环到西环泳棚的胶片摄影路书。沿港岛向西，查看 8 个机位、步行路线、实拍图和 6×6 与半格的取景方向。">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="胶片散步">
+<meta name="apple-mobile-web-app-title" content="胶片散步">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" sizes="180x180" href="touch.png">
+<link rel="icon" href="film.svg" type="image/svg+xml">
+<link rel="manifest" href="film.webmanifest">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="map-data.js" as="script">
+<script src="map-data.js" defer></script>
+<script src="walk.js" defer></script>
+
+</head>
+<body>
+<header id="head">
+ <div class="bar mw"><button class="brand" data-action="home" aria-label="回到路线总览"><span class="logomark"><i></i></span>胶片散步 <small>HONG KONG</small></button>
+ <nav aria-label="路书内容"><button data-page="trip" class="on">路线</button><button data-page="photos">实拍图册</button><button data-page="gear">相机手记</button><button data-page="wheel">摩天轮</button><button data-page="save">离线下载</button><button data-page="info">参考</button></nav>
+ <a id="gatefast" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.279755%2C114.118037&amp;travelmode=walking" class="button dark">泳棚入口</a></div>
+</header>
+<main class="mw">
+<section id="trip">
+ <div class="titleline">
+  <div><div class="eyebrow"><i></i>2026.12.14 · 香港岛<span class="district">中西区</span></div>
+  <h1>从中环到西环泳棚<span class="stopdot">。</span></h1>
+  <p class="intro"><small>13:30 中环 J2</small><span>·</span><small>步行约 3.6 km</small><span>·</span><small>港岛线 3 站</small><span>·</span><small>8 个机位</small></p></div>
+  <div class="sunhead"><div class="sunicon"><b></b></div><div><small>日落 · 西南偏西 245°</small><strong>17:41</strong></div></div>
+ </div>
+ <div id="loading" role="status">正在载入地图与机位…<br><a href="route.png">先看路线卡</a><a href="guide.pdf">直接打开路书</a></div>
+ <div class="timelineWrap" id="timelineTop">
+ <div class="timeline" role="group" aria-label="分站选择" id="timeline"></div></div>
+ <div class="deck" id="detail">
+  <section class="mapside">
+    <div id="mapunit">
+     <div class="mapnav"><div id="maptabs" class="rail"></div><button data-action="fullmap" class="smallbtn" aria-label="展开或收起地图" id="expand">放大</button></div>
+     <div id="mapwindow" class="mapwindow">
+      <div id="map"></div>
+      </div>
+     <div class="mapmeta"><div class="legend" id="legend"></div><div class="zoomtools"><button data-action="zoomin" aria-label="放大地图">＋</button><button data-action="zoomout" aria-label="缩小地图">−</button><button data-action="reset" aria-label="恢复初始视野">⌖</button></div>
+     </div>
+     <div id="angles" hidden>
+      <div class="aimrow"><div class="rail" role="group" aria-label="选择取景方向"><button data-look="bridge">对准桥头</button><button data-look="gap">看岛隙</button><button data-look="sun">向左看光</button></div><div class="rail" role="group" aria-label="选择相机画幅"><button data-film="sq">6×6</button><button data-film="pt">半格竖</button><button data-film="land">半格横</button></div></div>
+      <div class="slideRow"><b id="clockval">17:41</b><input id="sunpos" type="range" min="0" max="71" value="71" step="1" aria-label="从 16:30 调至 17:41" /><span id="sundir"></span></div>
+      <p id="scopeNote"></p>
+     </div>
+    </div>
+    <div id="directions"></div>
+  </section>
+  <section class="onspot">
+   <div id="photobox"></div>
+   <article id="words"></article>
+  </section>
+ </div>
+ <div class="flip" id="flip"></div>
+ <section class="lower">
+ <div class="subhead"><div><div class="eyebrow">THE LAST HOUR &nbsp; &nbsp;/&nbsp; &nbsp; 08</div><h2>到泳棚，先拍桥，再向左找光。</h2></div><button class="button" data-jump="8">看泳棚入口小图</button></div>
+ <div id="golden"></div>
+ <div class="return" id="returnblock"></div>
+ </section>
+</section>
+<section id="photos" hidden>
+ <div class="introtitle"><div class="eyebrow">CONTACT SHEET &nbsp;/&nbsp; 21 PHOTOGRAPHS</div><h1>先看实拍<span class="stopdot">。</span></h1><p>点照片能看完整构图，切换画框可以模拟半格竖幅、横幅和 6×6。下方均为不同年份的实景参考，器材与季节各不相同。</p></div>
+ <div id="album"></div>
+</section>
+<section id="gear" hidden>
+ <div class="introtitle"><div class="eyebrow">KODAK GOLD 200 &nbsp; / &nbsp; 两种画幅</div><h1>同一束光，两种拍法<span class="stopdot">。</span></h1><p>两卷都设 ISO 200。装片前看一眼电池和快门，120 带好遮光袋或空卷盒，换片避开直晒。</p></div>
+ <div id="gearpanel"></div>
+</section>
+<section id="wheel" hidden>
+ <div class="introtitle wheel-title">
+  <div class="eyebrow">可选附录　/　CENTRAL PIERS</div>
+  <h1>中环摩天轮<span class="stopdot">。</span></h1>
+  <p>从中环 A 口上天桥，先拍正面，再走约 130 米拍侧面。拍完到 J2 共约 1.65 公里，另留 35–45 分钟。主线仍从 13:30 开始。</p>
+ </div>
+ <div class="wheel-select">
+  <div class="rail" role="group" aria-label="摩天轮取景位置">
+   <button data-wpick="w1" aria-pressed="true" class="on">W1　拍正面</button>
+   <button data-wpick="w2" aria-pressed="false">W2　拍侧面</button>
+  </div>
+  <button class="smallbtn" id="w-to-map">看步行图</button>
+ </div>
+ <div class="wheel-layout">
+  <div class="wheel-photo" id="w-photo"></div>
+  <div class="wheel-mapbox">
+   <div class="mapnav"><b>中环站至码头</b><div class="rail" role="group" aria-label="摩天轮地图范围"><button data-wmap="wheel" class="on" aria-pressed="true">路线</button><button data-wmap="wzoom" aria-pressed="false">站位</button></div></div>
+   <div id="w-map"></div>
+   <div id="w-key" class="legend"></div>
+   <div id="w-links" class="wheel-where"></div>
+  </div>
+  <article class="guideBox" id="w-description" aria-live="polite"></article>
+  <section class="guideBox wheel-steps">
+    <div class="eyebrow">步行　/　独立安排</div>
+    <h2>从中环 A 口上天桥</h2>
+    <p><b>走到 W1 约 470 米。</b> A 口旁上天桥，按「中環碼頭」往 IFC 走。到分岔沿「香港摩天輪」和 Central Yards 临时通道指示转入，往码头方向看右侧窗外。</p>
+    <p><b>再走约 130 米到 W2。</b> 接近码头的半开放段，在不挡路的宽处回望。通道有围板就沿开放段换一格窗，拍不到完整轮缘也可以只拍一段红色弧线。</p>
+    <p><b>接回 J2。</b> 沿原通道往 IFC 方向折回中环 A 口附近。沿干诺道中向东走，右转雪厂街，左转遮打道，从广场外侧到 J2，再按主线去 01。</p>
+    <aside>从 A 口经两处拍摄再到 J2 共约 1.65 公里，另留 35–45 分钟。时间紧就只拍 W1，省约 5–8 分钟。若 13:30 才到又想准时出发，可把这段留到另一次。</aside>
+    <div class="buttons" id="w-return"></div>
+  </section>
+ </div>
+ <div id="w-lower" class="wheel-lower"></div>
+ <div class="wheel-tail">
+  <div><h3>拍三张就够了</h3><p>用 Pentax 17 的余片拍一张完整轮廓、一张侧面楼群、一张带行人的竖幅。双机都按 Gold 200 测光。6×6 只在还有额外余片时用一格，主线的 12 格不挪用。</p></div>
+  <button data-page="trip" class="button dark">回到主线</button>
+ </div>
+ <div id="w-refs"></div>
+</section>
+<section id="save" hidden>
+ <div class="introtitle">
+  <div class="eyebrow">OFFLINE &nbsp; / &nbsp; 12.14 &nbsp; 香港岛</div>
+  <h1>把路书带在身上<span class="stopdot">。</span></h1>
+  <p>出发前把路线卡存到相册，再把完整路书存进手机。没有信号时也能查机位、认入口。</p>
+ </div>
+ <div class="takeaway">
+  <div class="printview"><a href="route.png" target="_blank" rel="noopener" aria-label="查看一屏路线卡大图"><img loading="lazy" src="route.png" alt="中环到西环泳棚的路线、8 个拍摄时间和入口导航码" width="1512" height="3123"></a></div>
+  <div class="saveitems">
+   <article><h2>一屏路线卡</h2><p>8 个时间点、换乘站和绿扶手楼梯口。点开大图，长按保存到相册。</p>
+    <div class="buttons"><a class="button dark" href="route.png" target="_blank" rel="noopener">查看大图</a><a class="button" download="胶片散步-一屏路线.png" href="route.png">下载 PNG · 0.8 MB</a></div>
+   </article>
+   <article><h2>手机路书</h2><p>共 21 页。首页点照片可跳到机位。第 12 页是泳棚入口，第 15 页是回程，第 20–21 页是摩天轮附录。</p>
+    <div class="buttons"><a class="button dark" href="guide.pdf" target="_blank" rel="noopener">打开路书</a><a class="button" download="胶片散步-手机路书.pdf" href="guide.pdf">下载 PDF · 12.7 MB</a></div>
+   </article>
+   <article><h2>地图轨迹</h2><p>可导入支持 KML 的地图应用，包含 15 个位置与 5 条路线。外部导航可能会改走其他街道。</p>
+    <div class="buttons"><a class="button" download="港岛机位与路线.kml" href="route.kml">下载 KML · 30 KB</a></div>
+   </article>
+   <aside>在线地图和街景需要网络。保存后请在「文件」或相册里打开一次，确认下载完整。若手机直接显示 PDF，可在浏览器的分享菜单中存到设备。</aside>
+  </div>
+ </div>
+</section>
+
+<section id="info" hidden>
+ <div class="introtitle"><div class="eyebrow">NOTES &amp; CREDITS</div><h1>路线上用到的资料<span class="stopdot">。</span></h1><p>时间均为香港本地时间。路书按照 2026 年 12 月 14 日的光线和交通规划。离线查看前，请先下载 PDF 和路线卡。</p></div>
+ <div id="sourcepanel"></div>
+</section>
+<noscript>此浏览器未开启脚本，可<a href="guide.pdf">直接查看手机路书 PDF</a>。</noscript>
+</main>
+<footer class="mw"><span>12.14 &nbsp; / &nbsp; CENTRAL TO SAI WAN</span><span>地图 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>　<button data-page="info">照片与出处</button></span></footer>
+<dialog id="viewer" aria-label="实拍参考和取景框"><div class="vwhead"><div id="vwtitle"></div><button data-action="dismiss" aria-label="关闭预览">关闭 ×</button></div><div id="vwstage"><div id="framed"><img id="fullphoto" alt=""><div id="mask" hidden><span></span></div></div><button data-vprev aria-label="上一张">‹</button><button data-vnext aria-label="下一张">›</button></div><div class="vwfoot"><div class="rail" id="aspects"><button data-frame="0">原图</button><button data-frame="1">半格竖幅</button><button data-frame="2">半格横幅</button><button data-frame="3">6 × 6</button></div><div id="vwcaption"></div><div id="vwcred"></div></div></dialog>
+<div id="live" class="sr" aria-live="polite"></div>
+</body></html>
